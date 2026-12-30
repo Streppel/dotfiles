@@ -8,6 +8,7 @@ hypridle
 xdg-desktop-portal-hyprland
 xorg-xwayland
 waybar
+wofi
 kitty
 uwsm
 

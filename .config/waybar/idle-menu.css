@@ -1,0 +1,25 @@
+/* wofi menu of scripts/idle-suspend.sh, same look as the waybar tooltips */
+
+* {
+	font-family: 'JetBrainsMono Nerd Font', 'JetBrains Mono', monospace;
+	font-size: 13px;
+	border-radius: 0;
+	box-shadow: none;
+}
+
+window {
+	background-color: #0d0d14;
+	border: 1px solid #76946a;
+}
+
+#outer-box { padding: 4px; }
+#text { color: #dcd7ba; }
+
+#entry {
+	padding: 4px 8px;
+	background: transparent;
+	outline: none;
+}
+
+#entry:selected { background: #76946a; }
+#text:selected { color: #0d0d14; }

@@ -172,6 +172,7 @@ hl.bind(mainMod .. " + M",     hl.dsp.exec_cmd("~/.config/hypr/scripts/logout.sh
 hl.bind(mainMod .. " + E",     hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + W",     hl.dsp.exec_cmd("firefox"))
 hl.bind(mainMod .. " + L",     hl.dsp.exec_cmd("hyprlock"))
+hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("systemctl suspend"))
 hl.bind(mainMod .. " + V",     hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mainMod .. " + space", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + TAB",   hl.dsp.focus({ workspace = "e+1" }))

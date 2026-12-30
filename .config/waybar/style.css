@@ -90,6 +90,7 @@ tooltip label {
 #network-io,
 #custom-netkey,
 #netio,
+#custom-idle-suspend,
 #custom-hyprsunset,
 #network,
 #pulseaudio,
@@ -169,6 +170,10 @@ tooltip label {
 
 #keyboard-state { color: @mauve; }
 
+#custom-idle-suspend { color: @green; }
+#custom-idle-suspend.paused { color: @yellow; }
+#custom-idle-suspend.off { color: @overlay1; }
+
 #custom-hyprsunset { color: @yellow; }
 #custom-hyprsunset.paused { color: @overlay1; }
 
@@ -215,6 +220,7 @@ tooltip label {
 #custom-netkey:hover,
 #netio:hover,
 #backlight:hover,
+#custom-idle-suspend:hover,
 #network:hover,
 #pulseaudio:hover,
 #custom-launcher:hover,

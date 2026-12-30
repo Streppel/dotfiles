@@ -22,6 +22,7 @@
   "modules-right": [
     "battery",
     "keyboard-state",
+    "custom/idle-suspend",
     "custom/hyprsunset",
     "pulseaudio",
     "network",
