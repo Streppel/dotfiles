@@ -33,6 +33,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("hyprsunset")
     hl.exec_cmd("hypridle")
     hl.exec_cmd("/usr/lib/polkit-kde-authentication-agent-1")
+    hl.exec_cmd("env GDK_BACKEND=wayland handy --start-hidden")
     hl.exec_cmd("firefox")
     hl.exec_cmd("kitty")
     hl.exec_cmd("Telegram")
@@ -184,6 +185,9 @@ hl.bind(mainMod .. " + J",     hl.dsp.layout("togglesplit"))
 hl.bind("Print",       hl.dsp.exec_cmd("~/.config/hypr/scripts/screenshot.sh region"))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd("~/.config/hypr/scripts/screenshot.sh full"))
 hl.bind("CTRL + Print",  hl.dsp.exec_cmd("~/.config/hypr/scripts/ocr.sh"))
+
+-- Handy: speech-to-text (Wayland global shortcut)
+hl.bind("CTRL + ALT + space", hl.dsp.exec_cmd("handy --toggle-transcription"))
 
 -- Resize active
 hl.bind(mainMod .. " + CTRL + right", hl.dsp.window.resize({ x = 20,  y = 0,  relative = true }), { repeating = true })
